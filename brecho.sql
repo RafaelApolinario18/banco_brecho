@@ -1,4 +1,4 @@
-
+create database brecho;
 
 create table pessoa (
     id_pessoa int primary key auto_increment,
